@@ -1,0 +1,29 @@
+<!DOCTYPE html> <!-- es HTML5 -->
+<html lang="es"> <!-- idioma de la pagina -->
+<head> <!-- datos que no se ven -->
+  <meta charset="UTF-8"> <!-- para tildes y ñ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- para el celu -->
+  <title>Inscripción al taller</title> <!-- nombre de la pestaña -->
+</head>
+<body>
+  <h1>Inscripción al taller</h1>
+  <!-- Uso post porque se mandan datos personales para anotarse y no quiero que queden en la URL.
+       Igual para que viajen cifrados hace falta HTTPS. -->
+  <form action="#" method="post">
+    <p><label for="nombre">Nombre</label>
+    <input type="text" id="nombre" name="nombre" required></p> <!-- obligatorio -->
+    <p><label for="mail">Mail</label>
+    <input type="email" id="mail" name="mail"></p> <!-- valida el formato -->
+    <p>Turno:
+      <input type="radio" id="manana" name="turno" value="manana"> <label for="manana">Mañana</label>
+      <input type="radio" id="tarde" name="turno" value="tarde"> <label for="tarde">Tarde</label>
+    </p> <!-- mismo name: se elige uno solo -->
+    <p><label for="taller">Taller</label>
+    <select id="taller" name="taller"> <!-- lista desplegable -->
+      <option value="robotica">Robótica</option>
+      <option value="foto">Fotografía</option>
+    </select></p>
+    <button type="submit">Enviar</button>
+  </form>
+</body>
+</html>

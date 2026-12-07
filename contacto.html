@@ -1,0 +1,29 @@
+<!DOCTYPE html> <!-- es HTML5 -->
+<html lang="es"> <!-- idioma de la pagina -->
+<head> <!-- datos que no se ven -->
+  <meta charset="UTF-8"> <!-- para tildes y ñ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- para el celu -->
+  <title>Contacto</title> <!-- nombre de la pestaña -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap"> <!-- fuente de Google -->
+  <link rel="stylesheet" href="css/estilos.css"> <!-- mi CSS -->
+</head>
+<body>
+  <header> <!-- encabezado -->
+    <h1>Kiosco del barrio</h1>
+    <nav><a href="index.html">Inicio</a> <a href="contacto.html">Contacto</a></nav> <!-- menu -->
+  </header>
+  <main>
+    <h2>Escribinos</h2>
+    <form action="#" method="post"> <!-- post: no deja los datos en la URL -->
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" name="nombre" required>
+      <label for="mail">Mail</label>
+      <input type="email" id="mail" name="mail" required>
+      <label for="msj">Mensaje</label>
+      <textarea id="msj" name="msj" rows="4"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </main>
+  <footer>Kiosco del barrio</footer>
+</body>
+</html>

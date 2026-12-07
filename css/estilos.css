@@ -1,0 +1,30 @@
+/* reset: saca los margenes que pone cada navegador */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+img { max-width: 100%; height: auto; display: block; }
+
+/* estilos generales */
+body { font-family: "Nunito", Arial, sans-serif; background: #eef5fb; color: #1d2b36; line-height: 1.5; }
+h1 { color: #14508c; }
+header, main, footer, body > h1, body > p, body > img { margin: 16px; }
+nav a { margin-right: 16px; color: #14508c; }
+
+/* parrafo resaltado */
+.destacado { background: #fff1a8; padding: 8px; }
+
+/* tarjetas: en el celu van una abajo de otra */
+.tarjetas { display: flex; flex-direction: column; gap: 16px; }
+.tarjeta { background: white; padding: 16px; border: 2px solid #c5d3df; border-radius: 8px; }
+.tarjeta img { width: 100%; }
+
+/* boton y cambio de color al pasar el mouse */
+button { background: #14508c; color: white; border: 0; border-radius: 6px; padding: 8px 16px; cursor: pointer; }
+button:hover { background: #c0392b; }
+
+/* formulario del proyecto en columna */
+main form { display: flex; flex-direction: column; gap: 8px; max-width: 400px; }
+
+/* desde tablet: en fila y con el mismo ancho */
+@media (min-width: 768px) {
+  .tarjetas { flex-direction: row; }
+  .tarjeta { flex: 1; }
+}
